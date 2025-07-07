@@ -26,3 +26,6 @@ Los usuarios pueden personalizar su experiencia, desde la elección de títulos 
 
 ## 9. Métricas de Éxito
 Dividis incluye métricas de éxito que permiten a los usuarios rastrear su progreso y logros. Esto no solo ayuda a mantener la motivación, sino que también proporciona una visión clara de cómo están avanzando en su viaje de auto-mejora.
+
+## Resumen Ejecutivo y Entregables del Proyecto Dividis
+[ResumenEjecutivo](ResumenEjecutivo.md)
