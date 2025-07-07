@@ -1,5 +1,20 @@
 # Resumen Ejecutivo y Entregables del Proyecto Dividis
 
+## Recorrido del Usuario a través de las 8 Categorías
+
+El usuario inicia su viaje en la categoría de **Salud**, donde tras completar los primeros hitos y declaraciones, desbloquea la siguiente área. El avance es secuencial: cada vez que el usuario completa los 4 pilares de un área (Visión, Propósito, Creencias, Estrategias), accede a la siguiente categoría (Personalidad, Intelecto, Carrera, Finanzas, Calidad de Vida, Emocionalidad, Relaciones y finalmente Visión General).  
+Cada módulo aporta herramientas y misiones específicas, reforzando la motivación y el sentido de progreso. El recorrido está gamificado: solo una categoría está activa al inicio y el resto se desbloquea conforme el usuario avanza, integrando hábitos, reflexiones y logros en cada etapa.
+
+## Los 4 Pilares de Progreso
+
+Cada área vital se estructura en torno a 4 pilares fundamentales:
+- **Visión:** Define el objetivo o meta principal del usuario en esa área.
+- **Propósito:** Explica el “por qué” detrás de la meta, conectando con la motivación personal.
+- **Creencias:** Identifica pensamientos, valores o paradigmas que influyen en el avance.
+- **Estrategias:** Enumera acciones concretas y planes para lograr la visión.
+
+El usuario debe crear una declaración en cada pilar para completar el área y desbloquear la siguiente. Esta estructura guía el autodescubrimiento y asegura un avance ordenado y reflexivo.
+
 ## Propósito y Alcance
 
 Dividis es una plataforma web gamificada de desarrollo personal, cuyo objetivo es ayudar a los usuarios a progresar en ocho áreas vitales de su vida mediante misiones, herramientas desbloqueables y una experiencia cósmica motivadora. El alcance incluye tanto la solución técnica (backend, frontend, infraestructura) como la experiencia de usuario y la documentación asociada.
@@ -9,6 +24,7 @@ Dividis es una plataforma web gamificada de desarrollo personal, cuyo objetivo e
 - **Aplicación web funcional** con:
   - Sistema de registro, login y autenticación JWT.
   - Dashboard galáctico con barra de experiencia, radar chart y mensajes motivacionales.
+ - Viaje galáctico interactivo: el usuario recorre secuencialmente las 8 áreas/categorías, completando los 4 pilares de cada una (Visión, Propósito, Creencias, Estrategias), ingresa declaraciones y desbloquea nuevas áreas, herramientas y misiones. El avance se visualiza en el dashboard y se refuerza con feedback motivacional y gamificación.
   - Módulos de áreas vitales (ver detalle abajo).
   - Herramientas desbloqueables por módulo (habit tracker, diálogos socráticos, gestor de tiempo, etc.).
   - Sistema de misiones diarias/semanales y gamificación.
@@ -37,7 +53,12 @@ Dividis es una plataforma web gamificada de desarrollo personal, cuyo objetivo e
   - Entorno de producción en Fly.io (URLs públicas).
   - Accesos y usuarios de prueba documentados.
 
-
+- **Documentación completa**
+  - Guía de instalación y configuración.
+  - Manual de uso y flujos clave.
+  - Guía de testing y criterios de aceptación.
+  - Documentación técnica y estructura del proyecto.
+  - Políticas y buenas prácticas de equipo.
 
 ## Criterios de Éxito y Definición de “Hecho”
 
@@ -46,7 +67,7 @@ Dividis es una plataforma web gamificada de desarrollo personal, cuyo objetivo e
 - Documentación actualizada y accesible para usuarios y desarrolladores.
 - Accesibilidad AA y experiencia mobile validadas.
 - Entornos de testing y producción funcionales, con usuarios de prueba.
-
+- Feedback del cliente y QA integrado en los entregables finales.
 
 ## Expectativas y Límites
 
