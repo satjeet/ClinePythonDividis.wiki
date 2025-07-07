@@ -90,5 +90,6 @@ git push origin feature/nombre-de-tu-mejora
 - [Contexto del Producto](ProductContext.md)
 - [Características](Features.md)
 - [Roadmap](Roadmap.md)
+- [Guia de Testing](GuiaTesting.md)
 
 ¡Gracias por sumarte a Dividis! Si tienes dudas, pregunta a tu mentor o líder de
